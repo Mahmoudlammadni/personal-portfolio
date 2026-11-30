@@ -25,6 +25,57 @@ All filtering and state management is handled client-side through Redux, keeping
       'projects/anime-fusion/details3.png',
     ]
 },
+
+{
+  id: 'abhshod-dms',
+  title: 'ABHSHOD - Document Management System',
+
+  shortDesc: 'An internal document and administrative management platform designed to digitize document workflows, organize administrative records, manage staff information, and facilitate document retrieval and payment-related operations.',
+
+  description: `ABHSHOD DMS is an internal web-based document and administrative management application developed for ABHSHOD (Agence du Bassin Hydraulique de Sakia El Hamra et Oued Eddahab) to support its administrative workflows.
+
+The application provides a centralized platform for organizing and managing administrative documents, reducing reliance on manual record handling and making information easier to access and retrieve.
+
+The system includes a dashboard providing an overview of application data, document organization through categorized sections (Rubriques), document management, staff information management, and payment-related records.
+
+A search functionality facilitates document and record retrieval, while structured data management helps maintain consistency across administrative operations. Excel export capabilities allow users to extract and work with structured information for administrative reporting.
+
+The application implements authentication and role-based access control to protect sensitive administrative information and restrict access to authorized operations. Different user permissions govern access to documents, payment-related information, administrative modules, and management operations.
+
+The backend follows Laravel's MVC architecture, using Eloquent ORM for database interactions and migrations for database structure management. The interface is developed using Blade templates, Tailwind CSS, and Alpine.js to provide a responsive and interactive user experience.
+
+Particular attention is given to application security, including access control, authorization, session management, and protection of sensitive document operations.
+
+The project demonstrates practical experience in developing business-oriented web applications, database management, authentication, authorization, document workflows, and translating real administrative requirements into software solutions.`,
+
+  stack: [
+    'Laravel 12',
+    'PHP',
+    'MySQL',
+    'Blade',
+    'Tailwind CSS',
+    'Alpine.js',
+    'OpenSpout',
+    'Vite'
+  ],
+
+  github: null,
+  live: null,
+
+  images: [
+    'projects/abhshod-dms/1.png',
+    'projects/abhshod-dms/2.png',
+    'projects/abhshod-dms/3.png',
+    'projects/abhshod-dms/4.png',
+    'projects/abhshod-dms/5.png',
+    'projects/abhshod-dms/6.png',
+    'projects/abhshod-dms/7.png',
+    'projects/abhshod-dms/8.png',
+    'projects/abhshod-dms/9.png',
+   
+  ]
+},
+
   {
     id: 'task-management-saas',
     title: 'Task Management SaaS',
