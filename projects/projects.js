@@ -27,6 +27,73 @@ All filtering and state management is handled client-side through Redux, keeping
 },
 
 {
+  id: 'healthy-laayoune',
+  title: 'Healthy Laayoune - Clinic Management Platform',
+
+  shortDesc: 'A full-stack clinic management platform combining medical administration, patient management, appointment scheduling, financial operations, inventory tracking, and a multilingual patient-facing portal with real-time communication.',
+
+  description: `Healthy Laayoune is a comprehensive full-stack clinic management platform developed as a graduation project for the DTS Full Stack Development programme at CMC. The application is designed to digitize medical practice operations by centralizing administrative, medical, financial, and patient-related workflows within an integrated web-based system.
+
+The platform consists of a React-based administrative dashboard powered by a Laravel REST API, alongside a separate patient-facing web application that allows patients to interact with the clinic remotely. This architecture provides distinct interfaces for internal clinic staff and external patients.
+
+The administrative platform includes several interconnected management modules covering patient profiles, doctors, nurses, reception staff, reservations, medical sessions, periodic treatments, diagnoses, medications, medical tests, and prescriptions. It also provides tools for managing medical equipment, machine maintenance, technicians, inventory, stock operations, and financial records.
+
+Staff management includes user administration and permission management, allowing the application to organize access to different administrative operations. The dashboard also provides analytical visualizations and machine-related graphs to facilitate the monitoring of clinic activities and operational data.
+
+A dedicated patient-facing platform extends the application's functionality beyond internal administration. It provides public clinic information, articles, announcements, multilingual content in French, Arabic, and English, patient authentication, OTP-based registration, password recovery, reservation requests, document requests, and access to personal reservation information.
+
+Real-time communication is implemented using Laravel Reverb and Laravel Echo, enabling event-driven synchronization between connected application components. The platform also includes an internal messaging system supporting text messages and file, image, and audio attachments.
+
+Document generation is handled on the frontend using html2pdf.js, allowing the application to generate medical documents such as prescriptions, certificates, and laboratory reports. Email integration is also implemented for laboratory result communication.
+
+The backend follows Laravel's MVC architecture, using Eloquent ORM for database interactions, dedicated controllers and service classes for business operations, API routes for communication, and Laravel Sanctum for token-based authentication. The administrative frontend is developed with React 19 and TypeScript, using Redux Toolkit for centralized state management and React Router for application navigation.
+
+The project demonstrates practical experience in developing complex full-stack business applications, designing RESTful APIs, managing relational data, implementing real-time communication, integrating multiple application modules, and building interconnected administrative and patient-facing interfaces.`,
+
+  stack: [
+    'Laravel 12',
+    'PHP',
+    'React 19',
+    'TypeScript',
+    'JavaScript',
+    'MySQL',
+    'Tailwind CSS',
+    'Material UI',
+    'Redux Toolkit',
+    'React Router',
+    'Axios',
+    'Laravel Sanctum',
+    'Laravel Reverb',
+    'Laravel Echo',
+    'ApexCharts',
+    'html2pdf.js',
+    'Vite',
+    'Docker'
+  ],
+
+  github: null,
+  live: null,
+
+  images: [
+    'projects/cab-medical/14.jpg',
+    'projects/cab-medical/2.jpg',
+    'projects/cab-medical/3.jpg',
+    'projects/cab-medical/4.jpg',
+    'projects/cab-medical/5.jpg',
+    'projects/cab-medical/6.jpg',
+    'projects/cab-medical/7.jpg',
+    'projects/cab-medical/8.jpg',
+    'projects/cab-medical/9.jpg',
+    'projects/cab-medical/10.jpg',
+    'projects/cab-medical/1.jpg',
+    'projects/cab-medical/12.jpg',
+    'projects/cab-medical/13.jpg',
+      
+  ]
+},
+
+
+{
   id: 'abhshod-dms',
   title: 'ABHSHOD - Document Management System',
 
