@@ -91,7 +91,55 @@ The project demonstrates practical experience in developing complex full-stack b
       
   ]
 },
+{
+  id: 'dev-sahara',
+  title: 'Dev Sahara - Digital Solutions Platform',
 
+  shortDesc: 'A professional digital-solutions platform showcasing web development services, technical consulting, digital project planning, and technology resources.',
+
+  description: `Dev Sahara is a digital-solutions platform developed to establish an online presence for a technology-oriented brand and showcase its services, expertise, and professional identity.
+
+The website presents the company's services, focusing on web application development, digital solutions, technical consulting, guides, and design and project planning. It provides visitors with an overview of the company's capabilities and facilitates communication with potential clients.
+
+Built with Next.js 15 and React 19, the platform uses a modern component-based architecture to deliver a responsive and interactive user experience. TypeScript provides static typing and improved code maintainability, while Tailwind CSS 4 supports consistent styling and responsive interface development.
+
+The application integrates MongoDB through Mongoose for database management and includes authentication-related dependencies such as bcryptjs and JSON Web Tokens. Vercel Blob provides file storage capabilities, while Nodemailer supports email communication.
+
+Additional libraries enhance the user experience and application functionality, including Framer Motion for animations, Chart.js for data visualization, Zod for schema validation, and Lucide React for interface icons.
+
+The project demonstrates practical experience in developing modern full-stack web applications, building responsive interfaces, integrating database services, implementing authentication-related functionality, and working with modern React and Next.js technologies.`,
+
+  stack: [
+    'Next.js 15',
+    'React 19',
+    'TypeScript',
+    'Tailwind CSS 4',
+    'MongoDB',
+    'Mongoose',
+    'Node.js',
+    'Vercel Blob',
+    'JWT',
+    'bcryptjs',
+    'Nodemailer',
+    'Framer Motion',
+    'Chart.js',
+    'Zod',
+    'Lucide React'
+  ],
+
+  github: null,
+  live: 'https://www.devsahara.com',
+
+  images: [
+    'projects/dev-sahara/3.png',
+    'projects/dev-sahara/4.png',
+    'projects/dev-sahara/5.png',
+    'projects/dev-sahara/6.png',
+    'projects/dev-sahara/7.png',
+    'projects/dev-sahara/8.png',
+    'projects/dev-sahara/9.png',
+  ]
+},
 
 {
   id: 'abhshod-dms',
